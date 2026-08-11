@@ -43,6 +43,18 @@ const PROJECTS: Project[] = [
     rotate: -0.8,
     accent: 'bg-fuchsia-400',
   },
+  {
+    id: 'Nikki-Ai',
+    title: 'Nikki-Ai',
+    category: 'AI Automation',
+    year: '2026',
+    description:
+      'Ai-Powered Google Review Generater, which generates Google reviews for businesses using AI and automates the process of posting them on Google Maps.',
+    imageUrl: '/Thumbnails/NikkiAi2.png',
+    tags: ['AI/ML'],
+    rotate: -1.5,
+    accent: 'bg-pink-300',
+  }
 ];
 
 const SKILLS = [
@@ -54,6 +66,7 @@ const SKILLS = [
   { label: 'AWS', color: 'yellow' as const },
   { label: 'AI/ML', color: 'teal' as const },
   { label: 'REST APIs', color: 'magenta' as const },
+  { label: 'SEO', color: 'cream' as const },
 ];
 
 const EDUCATION = {
